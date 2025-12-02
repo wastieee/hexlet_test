@@ -11,11 +11,11 @@ const CafesTable = () => {
       try {
         const response = await fetch('/cafes');
         const data = await response.json();
-        setCafes(data.cafes || data); // учитываем структуру с полем cafes
+        setCafes(data.cafes || data); 
         setFilteredCafes(data.cafes || data);
       } catch (error) {
         console.error('Error fetching cafes:', error);
-        // Для тестов создаем моковые данные
+        
         const mockCafes = [
           {
             id: 1,
